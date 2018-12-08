@@ -1,6 +1,10 @@
 В init.php добавляем следующий код:
 ```php
-\Bitrix\Main\EventManager::getInstance()->addEventHandler('catalog','OnGetDiscountResult',array('#ВАШ_КЛАСС#','OnGetUserDiscount'));
+\Bitrix\Main\EventManager::getInstance()->addEventHandler(
+    'catalog',
+    'OnGetDiscountResult',
+    array('#ВАШ_КЛАСС#','OnGetUserDiscount')
+);
 ```
 
 В файл где у вас хранятся хэндлеры (функции вызываемые событиями) добавляем код:
