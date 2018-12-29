@@ -137,3 +137,18 @@ class Geo {
 
 }
 ```
+
+И еще функция с использованием api.sypexgeo
+```
+function chiliGetCity()
+{
+    if ($result = file_get_contents('http://api.sypexgeo.net/json/' . $_SERVER['REMOTE_ADDR'])) {
+        $result = @json_decode($result, true);
+        if (!empty($result['city']['name_ru'])) {
+            return $result['city']['name_ru'];
+        }
+    }
+    
+    return '';
+}  
+```
