@@ -139,7 +139,7 @@ class Geo {
 ```
 
 И еще функция с использованием api.sypexgeo
-```
+```php
 function chiliGetCity()
 {
     if ($result = file_get_contents('http://api.sypexgeo.net/json/' . $_SERVER['REMOTE_ADDR'])) {
