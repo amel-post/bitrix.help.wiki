@@ -17,4 +17,15 @@ function prepareYoutubeId(&$arFields)
     }
 }
 
+function getPropertyId($iblockId, $code)
+{
+    $result = false;
+    $propList = CIBlockProperty::GetList([], ['IBLOCK_ID' => $iblockId, 'CODE' => $code]);
+    if ($prop = $propList->Fetch())
+    {
+        $result = $prop['ID'];
+    }
+    return $result;
+}
+
 ```
