@@ -23,6 +23,7 @@
 ## Классы
 * [Класс для работы с Ipgeobase](https://github.com/amel-post/bitrix.help/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-Ipgeobase)
 * [Установка reCAPTCHA v2 на сайт](https://github.com/amel-post/bitrix.help/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-reCAPTCHA-v2-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82)
+* [Установка reCAPTCHA v3 на сайт](https://github.com/amel-post/bitrix.help/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-reCAPTCHA-v3-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82)
 * [ Установка ReCaptcha Invisible на сайт](https://github.com/amel-post/bitrix.help/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-ReCaptcha-Invisible-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82)
 
 ## Разное
